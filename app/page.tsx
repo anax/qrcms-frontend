@@ -13,6 +13,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { AnnualLeave, Dashboard, HaloIcon, InitialLeave, BereavementLeave } from 'halo-icons-react';
 
 export default function Home() {
   const features = [
@@ -104,6 +105,11 @@ export default function Home() {
               <Sparkles className="h-4 w-4 text-primary" />
               <span>The all-in-one QR code platform</span>
             </div>
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full border bg-muted/50 px-4 py-1.5 text-sm">
+              <Sparkles className="h-4 w-4 text-primary" />
+              <span>Free for 1 month</span>
+            </div>
+
             <h1 className="text-4xl font-bold tracking-tight sm:text-6xl mb-6">
               Create, Manage & Track
               <span className="text-primary block mt-2">QR Codes Like a Pro</span>

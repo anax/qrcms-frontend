@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 import {
     LayoutDashboard,
     QrCode,
+    BarChart3,
     CreditCard,
     Settings,
     LogOut,
@@ -58,6 +59,12 @@ export function Sidebar({ className }: SidebarProps) {
             icon: QrCode,
             href: "/qr",
             active: pathname.startsWith("/qr"),
+        },
+        {
+            label: "Reports",
+            icon: BarChart3,
+            href: "/reports",
+            active: pathname.startsWith("/reports"),
         },
         {
             label: "Billing",
